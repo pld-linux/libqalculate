@@ -1,19 +1,20 @@
 Summary:	A modern multi-purpose calculator library
 Summary(pl.UTF-8):	Nowoczesna, wielozadaniowa biblioteka kalkulatora
 Name:		libqalculate
-Version:	5.13.1
+Version:	5.13.2
 Release:	1
 License:	GPL
 Group:		Libraries
 Source0:	https://github.com/Qalculate/libqalculate/releases/download/v%{version}/%{name}-%{version}.tar.gz
-# Source0-md5:	6281f37e232de9367db370bd264bdc64
+# Source0-md5:	efce6b6c54e5feee17eccc75b7e1d41c
 URL:		https://qalculate.github.io/
 BuildRequires:	autoconf
 BuildRequires:	automake
-BuildRequires:	cln-devel >= 1.3
+BuildRequires:	curl-devel
 BuildRequires:	gettext-tools
-BuildRequires:	glib2-devel >= 1:2.0.0
+BuildRequires:	gmp-devel
 BuildRequires:	intltool
+BuildRequires:	libicu-devel
 BuildRequires:	libstdc++-devel
 BuildRequires:	libtool >= 2:1.5
 BuildRequires:	libxml2-devel >= 1:2.3.8
@@ -34,8 +35,6 @@ Summary:	Header files for qalculate library
 Summary(pl.UTF-8):	Pliki nagłówkowe biblioteki qalculate
 Group:		Development/Libraries
 Requires:	%{name} = %{version}-%{release}
-Requires:	cln-devel >= 1.1
-Requires:	glib2-devel >= 1:2.0.0
 Requires:	libxml2-devel >= 1:2.3.8
 
 %description devel
